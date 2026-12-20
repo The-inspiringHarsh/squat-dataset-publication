@@ -1,6 +1,6 @@
 # Paired squat dataset publication
 
-Research code and documentation for the **36-pair front- and side-view squat dataset**. The accompanying dataset draft contains 72 video files and 72 matching YOLO11 Pose CSVs, with 29,784 frame rows in total. The pair count is based on the historical roster codes. The front and side recordings are separate bouts.
+Research code and documentation for the **36-pair front- and side-view squat dataset**. The dataset contains 72 video files and 72 matching YOLO11 Pose CSVs, with 29,784 frame rows in total. Participant IDs run from `person_01` to `person_36`. The front and side recordings are separate bouts.
 
 | Folder | Contents |
 | --- | --- |
@@ -9,7 +9,7 @@ Research code and documentation for the **36-pair front- and side-view squat dat
 | [configs](configs/) | Inference settings for the two recorded runs |
 | [data/raw](data/raw/) | 72 face-blurred MP4 files, split by view |
 | [data/processed](data/processed/) | 72 matching YOLO11 CSVs, split by view |
-| [metadata](metadata/) | Recording manifest for the paired files |
+| [metadata](metadata/) | Recording manifest and mapping from the previous roster codes |
 | [models](models/) | Historical model filename and provenance |
 | [outputs](outputs/) | Aggregate package summary |
 

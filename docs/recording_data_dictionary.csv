@@ -1,6 +1,6 @@
 field,definition
-recording_id,Unique recording identifier formed from the historical roster code and view.
-participant_id,Historical roster code inherited from the organized source folders.
+recording_id,Unique recording identifier formed from the participant ID and view.
+participant_id,Consecutive repository participant ID shared by the front and side recordings.
 view,"front or side, inherited from the visually organized source folders."
 video_path,Relative path to the audio/metadata-scrubbed copy.
 has_keypoints,1 when a matching YOLO11 CSV is supplied and 0 when it is unavailable.
