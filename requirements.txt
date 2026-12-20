@@ -1,0 +1,2 @@
+# Dataset loading and verification use the Python 3.10+ standard library.
+# Optional historical model inference: see requirements-inference.txt.

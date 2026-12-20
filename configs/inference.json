@@ -1,0 +1,34 @@
+{
+  "model_file": "yolo11n-pose.pt",
+  "model_sha256": "869e83fcdffdc7371fa4e34cd8e51c838cc729571d1635e5141e3075e9319dc0",
+  "keypoint_schema": "COCO 17",
+  "input_image_size": 640,
+  "person_detection_confidence": 0.25,
+  "nms_iou": 0.7,
+  "device": "cpu",
+  "batch_frames": 8,
+  "person_selection": "Highest person-box confidence per frame",
+  "knee_angle_min_keypoint_confidence": 0.5,
+  "historical_run": {
+    "date": "2026-10-02",
+    "tables_included": 68,
+    "python": "3.14.3",
+    "ultralytics": "8.4.70",
+    "torch": "2.12.0+cpu",
+    "opencv": "4.13.0",
+    "numpy": "2.4.3"
+  },
+  "supplementary_run": {
+    "date": "2026-12-12",
+    "tables_included": 4,
+    "frames_processed": 1320,
+    "python": "3.14.3",
+    "ultralytics": "8.4.70",
+    "torch": "2.12.0+cpu",
+    "opencv": "4.13.0",
+    "numpy": "2.4.3",
+    "pandas": "3.0.1",
+    "torch_threads": 4,
+    "rng_seed": 0
+  }
+}

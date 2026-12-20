@@ -1,0 +1,4 @@
+view,roster_codes,recordings,keypoint_csvs,frame_rows,width_px,height_px,fps
+front,36,36,36,14772,1920,1080,25
+side,36,36,36,15012,1920,1080,25
+all,36,72,72,29784,1920,1080,25

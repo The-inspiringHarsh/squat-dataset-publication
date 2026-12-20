@@ -1,0 +1,63 @@
+field,unit,definition,missing_values
+frame_number,index,Zero-based original decoded frame index; one CSV row per frame.,empty or NaN; never imputed
+timestamp_s,seconds,"Frame index / frame rate, rounded in historical export.",empty or NaN; never imputed
+n_persons_detected,count,Number of model detections; keypoints retain the highest person-box confidence.,empty or NaN; never imputed
+bbox_x1,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+bbox_y1,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+bbox_x2,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+bbox_y2,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+bbox_conf,0 to 1,Uncalibrated model confidence; not human ground truth.,empty or NaN; never imputed
+nose_x,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+nose_y,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+nose_conf,0 to 1,Uncalibrated model confidence; not human ground truth.,empty or NaN; never imputed
+left_eye_x,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+left_eye_y,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+left_eye_conf,0 to 1,Uncalibrated model confidence; not human ground truth.,empty or NaN; never imputed
+right_eye_x,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+right_eye_y,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+right_eye_conf,0 to 1,Uncalibrated model confidence; not human ground truth.,empty or NaN; never imputed
+left_ear_x,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+left_ear_y,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+left_ear_conf,0 to 1,Uncalibrated model confidence; not human ground truth.,empty or NaN; never imputed
+right_ear_x,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+right_ear_y,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+right_ear_conf,0 to 1,Uncalibrated model confidence; not human ground truth.,empty or NaN; never imputed
+left_shoulder_x,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+left_shoulder_y,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+left_shoulder_conf,0 to 1,Uncalibrated model confidence; not human ground truth.,empty or NaN; never imputed
+right_shoulder_x,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+right_shoulder_y,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+right_shoulder_conf,0 to 1,Uncalibrated model confidence; not human ground truth.,empty or NaN; never imputed
+left_elbow_x,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+left_elbow_y,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+left_elbow_conf,0 to 1,Uncalibrated model confidence; not human ground truth.,empty or NaN; never imputed
+right_elbow_x,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+right_elbow_y,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+right_elbow_conf,0 to 1,Uncalibrated model confidence; not human ground truth.,empty or NaN; never imputed
+left_wrist_x,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+left_wrist_y,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+left_wrist_conf,0 to 1,Uncalibrated model confidence; not human ground truth.,empty or NaN; never imputed
+right_wrist_x,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+right_wrist_y,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+right_wrist_conf,0 to 1,Uncalibrated model confidence; not human ground truth.,empty or NaN; never imputed
+left_hip_x,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+left_hip_y,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+left_hip_conf,0 to 1,Uncalibrated model confidence; not human ground truth.,empty or NaN; never imputed
+right_hip_x,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+right_hip_y,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+right_hip_conf,0 to 1,Uncalibrated model confidence; not human ground truth.,empty or NaN; never imputed
+left_knee_x,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+left_knee_y,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+left_knee_conf,0 to 1,Uncalibrated model confidence; not human ground truth.,empty or NaN; never imputed
+right_knee_x,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+right_knee_y,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+right_knee_conf,0 to 1,Uncalibrated model confidence; not human ground truth.,empty or NaN; never imputed
+left_ankle_x,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+left_ankle_y,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+left_ankle_conf,0 to 1,Uncalibrated model confidence; not human ground truth.,empty or NaN; never imputed
+right_ankle_x,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+right_ankle_y,pixels,"Original image-space coordinate; origin top left, x rightward and y downward.",empty or NaN; never imputed
+right_ankle_conf,0 to 1,Uncalibrated model confidence; not human ground truth.,empty or NaN; never imputed
+left_knee_angle_deg,degrees,Projected 2-D interior hip-knee-ankle angle; unavailable when confidence is below 0.5. No clinical or frontal-valgus conclusion.,empty or NaN; never imputed
+right_knee_angle_deg,degrees,Projected 2-D interior hip-knee-ankle angle; unavailable when confidence is below 0.5. No clinical or frontal-valgus conclusion.,empty or NaN; never imputed
+blur_status,,Historical YOLO extraction/blur-run status. This does not certify the current organized-video blur or full-frame privacy. The supplementary keypoints-only run uses not_generated_keypoints_only; it did not generate or evaluate video blur.,empty or NaN; never imputed
