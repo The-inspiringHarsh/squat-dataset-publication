@@ -7,7 +7,9 @@ Research code and documentation for the **36-pair front- and side-view squat dat
 | [src](src/) | Dataset loader, file and frame verifier, and YOLO11 keypoint extraction |
 | [docs](docs/) | Data dictionaries and processing workflow |
 | [configs](configs/) | Inference settings for the two recorded runs |
-| [data](data/) | Layout and access information for the companion dataset |
+| [data/raw](data/raw/) | 72 face-blurred MP4 files, split by view |
+| [data/processed](data/processed/) | 72 matching YOLO11 CSVs, split by view |
+| [metadata](metadata/) | Recording manifest for the paired files |
 | [models](models/) | Historical model filename and provenance |
 | [outputs](outputs/) | Aggregate package summary |
 
@@ -16,8 +18,8 @@ Research code and documentation for the **36-pair front- and side-view squat dat
 The loader and verifier use the Python 3.10+ standard library. Media checks also require `ffprobe` on your PATH.
 
 ```sh
-python src/verify_dataset.py /path/to/zenodo_dataset --require-complete-keypoints
-python src/verify_dataset.py /path/to/zenodo_dataset --require-complete-keypoints --check-media
+python src/verify_dataset.py . --require-complete-keypoints
+python src/verify_dataset.py . --require-complete-keypoints --check-media
 ```
 
 The verifier checks SHA-256 checksums, recording pairs, the 17-keypoint CSV schema, frame counts and timestamps. The media check additionally inspects the packaged streams and selected container tags. These checks describe file integrity and structure. The separate visual review of face-blurring coverage is pending.
@@ -25,7 +27,7 @@ The verifier checks SHA-256 checksums, recording pairs, the 17-keypoint CSV sche
 ```python
 from src.dataset_loader import keypoints, recordings
 
-root = "/path/to/zenodo_dataset"
+root = "."
 recording = recordings(root)[0]
 first_frame = next(keypoints(root, recording))
 print(first_frame["frame_number"], first_frame["left_knee_angle_deg"])
@@ -46,4 +48,4 @@ Use the [input manifest header](docs/input_manifest.template.csv) to prepare a l
 
 ## Release status
 
-This private GitHub repository stages the software and documentation. The companion video and per-frame keypoint package is staged separately for Zenodo. A public dataset DOI, approved access terms and software licence are pending. The [citation template](CITATION.cff.template) is ready for the confirmed author list and version citation.
+This private GitHub repository stages the software, the 72 face-blurred recording copies and their per-frame keypoint tables. A public dataset DOI, approved access terms and software licence are pending. The [citation template](CITATION.cff.template) is ready for the confirmed author list and version citation.

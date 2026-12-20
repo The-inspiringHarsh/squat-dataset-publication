@@ -22,5 +22,17 @@ private_audit/
 /new_predictions/
 /data/*
 !/data/README.md
+!/data/raw/
+!/data/processed/
+/data/raw/**
+!/data/raw/front/
+!/data/raw/side/
+!/data/raw/front/*.mp4
+!/data/raw/side/*.mp4
+/data/processed/**
+!/data/processed/front/
+!/data/processed/side/
+!/data/processed/front/*.csv
+!/data/processed/side/*.csv
 /models/*
 !/models/README.md

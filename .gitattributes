@@ -1,1 +1,3 @@
 * text=auto eol=lf
+/data/raw/**/*.mp4 binary
+/data/processed/**/*.csv -text whitespace=cr-at-eol

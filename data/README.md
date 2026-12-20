@@ -1,17 +1,15 @@
-# Companion data
-
-The local package for this repository is named `zenodo_dataset` inside the 2026-12-12 publication draft. It contains one front and one side recording per roster code and a matching YOLO11 CSV per recording. Use the approved companion copy once access terms are finalized.
+# Squat recordings and keypoints
 
 ```text
-zenodo_dataset/
-├── data/person_XX/
-│   ├── front/person_XX_front.mp4 and person_XX_front.csv
-│   └── side/person_XX_side.mp4 and person_XX_side.csv
-├── metadata/
-│   ├── participants.csv
-│   ├── recordings.csv
-│   └── keypoint_data_dictionary.csv
-└── checksums.csv
+data/
+├── raw/
+│   ├── front/person_XX_front.mp4
+│   └── side/person_XX_side.mp4
+└── processed/
+    ├── front/person_XX_front.csv
+    └── side/person_XX_side.csv
 ```
 
-Point the repository's loader and verifier at the dataset root. The retained roster codes may have gaps. Keep both views of each code in the same split for model evaluation. The linkage was inherited from the organized source folders.
+The `raw` folder contains the face-blurred, audio-free source copies for this repository. The CSVs are YOLO11 results generated from the original frames. Each view has 36 matching video–CSV pairs.
+
+[The recording manifest](../metadata/recordings.csv) links each MP4 to its CSV. Both paths share the same filename stem and view. The retained roster codes may have gaps. Keep both views of each code in the same split for model evaluation.
